@@ -1,7 +1,8 @@
-Welcome to the carrot wiki!
+> Welcome to the carrot wiki! We are software-engineers Frontend Developers
+10.00.pm
+Sharing notes , thoughts about the frontend issues
 
-We are software-engineers
-Frontend Developers
+
 
 ## 12.05
 - kdongha
