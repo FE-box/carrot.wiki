@@ -1,6 +1,7 @@
 Welcome to the carrot wiki!
 
-We are frontend-software-engineers
+We are software-engineers
+Frontend Developers
 
 ## 12.05
 - kdongha
